@@ -1,1 +1,1 @@
-# Learning Git and Github
+# Learning git and github
